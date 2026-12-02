@@ -117,6 +117,84 @@ footer .logo img{display:block;width:min(260px,70vw);height:auto}
 .about-text .about-lead{font-size:clamp(1.35rem,2.3vw,1.7rem);line-height:1.4;letter-spacing:-.02em}
 .about-quote{margin:clamp(4rem,9vw,6.5rem) auto 0;max-width:20ch;text-align:center;font-weight:700;font-size:clamp(2rem,4.6vw,3.5rem);line-height:1.15;letter-spacing:-.04em;text-wrap:balance}
 @media(max-width:800px){.cream.about{padding:44px 0}.about .wrap{width:calc(100% - 56px)}.about-grid{grid-template-columns:1fr;gap:2.5rem}}
+.tf{padding:clamp(5rem,10vw,9rem) 0;scroll-margin-top:96px}
+.tf-green{font-family:var(--serif);color:#a9b788;-webkit-text-stroke:.045em currentColor;letter-spacing:.07em}
+.tf-eyebrow{font-size:1.05rem;letter-spacing:.22em;margin-bottom:1.2rem}
+.tf h2{max-width:16ch;font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.04;text-wrap:balance;margin-bottom:1.6rem}
+.tf-lead{max-width:36rem;font-size:clamp(1.05rem,1.8vw,1.25rem);line-height:1.6;color:#f6efe2;opacity:.88}
+.tf-note{font-size:1.02rem;max-width:36rem;margin-top:1.2rem;line-height:1.6}
+.tf-h3{font-family:var(--nom);font-weight:700;font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:-.035em;line-height:1.15;text-wrap:balance}
+.tf-h3--xl{font-size:clamp(2rem,4.6vw,3.4rem);letter-spacing:-.04em;line-height:1.05}
+.tf-tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:clamp(3rem,6vw,5rem) 0 2.2rem}
+.tf-tab{min-height:46px;padding:.6rem 1.2rem;border-radius:99px;border:1px solid var(--line);background:rgba(255,240,225,.04);color:#f6efe2;font-size:.95rem;transition:.25s}
+.tf-tab:hover{border-color:rgba(246,239,226,.55)}.tf-tab[aria-selected=true]{background:#f6efe2;color:#471029;border-color:#f6efe2;font-weight:600}
+.tf-panel{animation:in .5s ease}.tf-cat{font-size:1.05rem;max-width:40rem;margin:.7rem 0 1.8rem;line-height:1.6}
+.tf-list,.tf-incl{list-style:none}.tf-list{border-top:1px solid var(--line)}
+.tf-row{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;padding:1.5rem 0;border-bottom:1px solid var(--line);transition:padding .35s,border-color .35s,opacity .7s,transform .7s}
+.tf-name{font-size:clamp(1.15rem,2.2vw,1.55rem);font-weight:700;letter-spacing:-.03em;line-height:1.2}
+.tf-desc{font-size:.98rem;opacity:.75;margin-top:.3rem;max-width:34rem}
+.tf-cost{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:.25rem}
+.tf-from{font-family:var(--serif);color:#a9b788;-webkit-text-stroke:.045em currentColor;letter-spacing:.07em;font-size:.95rem}
+.tf-price{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:700;letter-spacing:-.04em;line-height:1;white-space:nowrap}
+.tf-packs,.tf-opt,.tf-cta{margin-top:clamp(5rem,10vw,8rem)}
+.tf-pack-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;margin-top:2.4rem}
+.tf-pack{display:flex;flex-direction:column;padding:clamp(1.6rem,3vw,2.2rem);border-radius:28px;transition:transform .5s,border-color .35s,opacity .7s}
+.tf-pname{font-size:1.05rem;letter-spacing:.18em;text-transform:uppercase}
+.tf-pprice{font-size:clamp(2.6rem,5vw,3.4rem);font-weight:700;letter-spacing:-.05em;line-height:1;margin:.9rem 0 1.4rem}
+.tf-incl{margin-bottom:2rem;flex:1;border-top:1px solid var(--line)}.tf-incl li{padding:.8rem 0;border-bottom:1px solid var(--line);font-size:.98rem;line-height:1.45}
+.tf-choose{display:flex;align-items:center;justify-content:center;text-align:center;width:100%}
+.tf-opt{max-width:760px}.tf-optlist{margin-top:1.6rem;border-top:1px solid var(--line)}
+.tf-optlist>div{display:flex;justify-content:space-between;gap:1.5rem;padding:.95rem 0;border-bottom:1px solid var(--line);font-size:1rem}.tf-optlist dt{opacity:.9}.tf-optlist dd{text-align:right;white-space:nowrap;font-weight:600}
+.tf-cta{text-align:center;padding:clamp(3.5rem,8vw,6rem) 0;border-block:1px solid var(--line)}.tf-cta .tf-lead{margin:1.4rem auto 2.2rem}.tf-cta .tf-note{margin:1.8rem auto 0}
+@media(min-width:700px){.tf-tabs{display:flex;flex-wrap:wrap;gap:10px}}
+@media(min-width:960px){.tf-pack-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.tf-row{flex-direction:column;align-items:flex-start;gap:.9rem}.tf-cost{flex-direction:row;align-items:baseline;gap:.7rem}.tf-optlist>div{flex-direction:column;gap:.2rem}.tf-optlist dd{text-align:left}}
+@media(hover:hover){.tf-row:hover{padding-left:14px;border-color:rgba(246,239,226,.5)}.tf-pack:hover{transform:translateY(-4px);border-color:rgba(246,239,226,.45)}}
+.js .tf-row.rv:nth-child(2){transition-delay:.08s}.js .tf-row.rv:nth-child(3){transition-delay:.16s}.js .tf-pack.rv:nth-child(2){transition-delay:.1s}.js .tf-pack.rv:nth-child(3){transition-delay:.2s}
+.note-tarifs{margin-top:.7rem;font-size:.95rem;line-height:1.5}
+.tf-droits{margin-top:clamp(5rem,10vw,8rem);scroll-margin-top:96px}.tf-droits .tf-lead{margin-top:1.4rem}
+.tf-dr-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;margin-top:2.6rem}
+.tf-dr-card{padding:clamp(1.6rem,3vw,2.4rem);border-radius:28px;transition:border-color .35s,opacity .7s,transform .7s}
+.tf-dr-label{font-size:1rem;letter-spacing:.16em}
+.tf-dr-card h4,.tf-dr-evo h4{font-family:var(--nom);font-weight:700;font-size:clamp(1.4rem,2.4vw,1.9rem);letter-spacing:-.035em;line-height:1.15;margin:.9rem 0 1rem}
+.tf-dr-card p:not(.tf-dr-label),.tf-dr-evo p{font-size:1rem;line-height:1.65;opacity:.88}
+.tf-dr-list{list-style:none;margin-top:1.6rem;border-top:1px solid var(--line)}.tf-dr-list li{padding:.8rem 0;border-bottom:1px solid var(--line);font-size:.98rem;line-height:1.5}.tf-dr-list strong{font-weight:700}
+.tf-dr-table{margin-top:clamp(3.5rem,7vw,5.5rem)}.tf-dr-rows{margin-top:1.6rem;border-top:1px solid var(--line)}
+.tf-dr-row{display:grid;grid-template-columns:1fr;gap:.35rem;padding:1.15rem 0;border-bottom:1px solid var(--line);transition:padding .35s,border-color .35s,opacity .7s,transform .7s}
+.tf-dr-row dt{font-weight:700;font-size:1.1rem;letter-spacing:-.02em}.tf-dr-row dd{opacity:.8;font-size:.98rem;line-height:1.55}
+.tf-dr-evo{margin-top:clamp(3.5rem,7vw,5.5rem);display:flex;flex-direction:column;align-items:flex-start;gap:1.8rem;padding:clamp(2rem,4vw,3rem) 0;border-block:1px solid var(--line)}.tf-dr-evo h4{margin-top:0}.tf-dr-evo p{max-width:40rem}
+.tf-dr-legal{margin-top:2.2rem;max-width:46rem;font-size:.95rem;line-height:1.6}
+@media(min-width:700px){.tf-dr-row{grid-template-columns:1fr 1.6fr;gap:2rem;align-items:baseline}.tf-dr-evo{flex-direction:row;align-items:center;justify-content:space-between;gap:3rem}.tf-dr-evo .btn{flex:none}}
+@media(min-width:900px){.tf-dr-grid{grid-template-columns:1fr 1fr}}
+@media(hover:hover){.tf-dr-row:hover{padding-left:14px;border-color:rgba(246,239,226,.5)}.tf-dr-card:hover{border-color:rgba(246,239,226,.45)}}
+.js .tf-dr-row.rv:nth-child(2){transition-delay:.06s}.js .tf-dr-row.rv:nth-child(3){transition-delay:.12s}.js .tf-dr-row.rv:nth-child(4){transition-delay:.18s}.js .tf-dr-row.rv:nth-child(5){transition-delay:.24s}.js .tf-dr-row.rv:nth-child(6){transition-delay:.3s}
+/* ===== Mise en page ordinateur / tablette (le mobile n'est pas modifié) ===== */
+@media(min-width:820px){.tf-pack-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2vw,2.4rem)}.tf-dr-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1180px;margin-inline:auto;gap:clamp(1.2rem,2.4vw,2.6rem)}}
+@media(min-width:900px){
+ .tf-intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(3rem,6vw,7rem);align-items:start}
+ .tf-intro .tf-eyebrow{grid-column:1/-1}.tf-intro h2{grid-column:1;grid-row:2/4;margin-bottom:0}
+ .tf-intro .tf-lead{grid-column:2;grid-row:2;max-width:none;margin-top:.9rem}.tf-intro .tf-note{grid-column:2;grid-row:3;max-width:none}
+ .tf-cat{max-width:56rem}.tf-desc{max-width:48rem}
+ .tf-opt{max-width:none}.tf-optlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(3rem,7vw,7rem);border-top:0}
+ .tf-optlist>div:nth-child(-n+2){border-top:1px solid var(--line)}.tf-optlist>div{font-size:1.08rem}.tf-opt .tf-note{max-width:60rem}
+ .tf-cta{text-align:left;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(3rem,6vw,7rem);align-items:start}
+ .tf-cta .tf-h3{grid-column:1;grid-row:1/4}.tf-cta .tf-lead{grid-column:2;max-width:none;margin:0 0 2rem}
+ .tf-cta>p:nth-child(3){grid-column:2}.tf-cta .tf-note{grid-column:2;max-width:none;margin:1.8rem 0 0}
+ .tf-droits .tf-lead{max-width:56rem}.tf-dr-table .tf-note{max-width:60rem}.tf-dr-evo p{max-width:56rem}.tf-dr-legal{max-width:72rem}
+}
+@media(min-width:1024px){
+ #accueil .cream .wrap,#tarifs .wrap,footer .wrap{width:min(1520px,100% - clamp(80px,10vw,200px))}
+ .about-text p{max-width:42rem}
+ .tf-pack{padding:clamp(2rem,2.4vw,2.8rem)}.tf-dr-card{padding:clamp(2rem,2.6vw,3rem)}
+ .tf-dr-row{grid-template-columns:minmax(14rem,3fr) 9fr}
+ .tf-packs,.tf-opt,.tf-cta,.tf-droits{margin-top:clamp(6rem,9vw,9rem)}
+}
+.tf-rev{margin-top:.6rem;font-size:.98rem}
+.tf-pack .tf-incl{margin-bottom:1.4rem}.tf-rev-box{margin-bottom:1.8rem;padding-top:1rem}
+.tf-rev-title{font-size:.95rem;font-weight:600;letter-spacing:-.01em;line-height:1.35}.tf-rev-box ul{list-style:none;margin-top:.5rem}.tf-rev-box li{font-size:.88rem;line-height:1.45;opacity:.75;margin-top:.3rem}
+.tf-rev-note{margin-top:clamp(3.5rem,7vw,5.5rem)}.tf-rev-note .tf-lead{max-width:36rem}
+.tf-rev-list{list-style:none;margin-top:1.8rem;border-top:1px solid var(--line)}.tf-rev-list li{padding:.95rem 0;border-bottom:1px solid var(--line);font-size:1rem;line-height:1.55;opacity:.88}
+@media(min-width:900px){.tf-rev-cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(3rem,6vw,7rem);align-items:start}.tf-rev-note .tf-lead{max-width:none}.tf-rev-list{margin-top:0}}
 </style>
 </head>
 <body>
@@ -126,7 +204,7 @@ footer .logo img{display:block;width:min(260px,70vw);height:auto}
  <nav aria-label="Principale"><a href="#projet">Votre projet</a><a href="https://mathieu008.github.io/Mon-Portfolio-2026/#design">Portfolio</a></nav>
  <button id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="veil"><i></i><i></i><i></i></button>
 </header>
-<div id="veil"><nav id="panel" class="glass" aria-label="Menu"><a class="big" href="#accueil">Accueil</a><a class="big" href="https://mathieu008.github.io/Mon-Portfolio-2026/#design">Mon portfolio</a><a class="big" href="#contact">Parlons de votre projet</a><hr><div class="social"></div></nav></div>
+<div id="veil"><nav id="panel" class="glass" aria-label="Menu"><a class="big" href="#accueil">Accueil</a><a class="big" href="https://mathieu008.github.io/Mon-Portfolio-2026/#design">Mon portfolio</a><a class="big" href="#tarifs">Tarifs</a><a class="big" href="#contact">Parlons de votre projet</a><hr><div class="social"></div></nav></div>
 
 <main id="contenu" tabindex="-1">
 <section id="accueil">
@@ -148,7 +226,117 @@ footer .logo img{display:block;width:min(260px,70vw);height:auto}
   </div>
   <p class="about-quote rv">«&nbsp;Faire de chaque idée une création qui vous ressemble.&nbsp;»</p>
  </div></div></section>
- <div class="cream"><div class="wrap"><h2 class="rv">Nos domaines de création</h2><div class="services"></div></div></div>
+ <div class="cream"><div class="wrap"><h2 class="rv">Mes domaines de création</h2><div class="services"></div></div></div>
+ <section class="tf" id="tarifs" aria-labelledby="tf-titre"><div class="wrap">
+  <div class="tf-intro">
+   <p class="tf-eyebrow tf-green rv">LES TARIFS</p>
+   <h2 id="tf-titre" class="rv">Le design, à la hauteur de vos idées.</h2>
+   <p class="tf-lead rv">Chaque projet est différent. Découvrez les tarifs indicatifs et trouvez la prestation qui correspond à vos ambitions.</p>
+   <p class="tf-note tf-green rv">Tarifs indicatifs — chaque projet peut faire l’objet d’un devis personnalisé.</p>
+  </div>
+  <div class="tf-tabs" role="tablist" aria-label="Catégories de prestations"><button type="button" role="tab" class="tf-tab" id="tf-t0" aria-controls="tf-p0" aria-selected="true">Musique</button><button type="button" role="tab" class="tf-tab" id="tf-t1" aria-controls="tf-p1" aria-selected="false" tabindex="-1">Affiches</button><button type="button" role="tab" class="tf-tab" id="tf-t2" aria-controls="tf-p2" aria-selected="false" tabindex="-1">Réseaux sociaux</button><button type="button" role="tab" class="tf-tab" id="tf-t3" aria-controls="tf-p3" aria-selected="false" tabindex="-1">Identité</button></div>
+  <div class="tf-panels">
+   <div class="tf-panel" role="tabpanel" id="tf-p0" aria-labelledby="tf-t0">
+    <h3 class="tf-h3">Musique &amp; univers artistiques</h3><p class="tf-cat tf-green">Pochettes musicales, univers artistiques, tracklists, annonces de sortie, teasers et visuels promotionnels.</p>
+    <ul class="tf-list">
+    <li class="tf-row rv"><div><h4 class="tf-name">Pochette de single</h4><p class="tf-desc">Visuel de couverture pour la sortie d’un single.</p><p class="tf-rev tf-green">2 allers-retours inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">90&nbsp;€</span></p></li>
+    <li class="tf-row rv"><div><h4 class="tf-name">Pochette d’EP / album</h4><p class="tf-desc">Visuel de couverture pour un EP ou un album.</p><p class="tf-rev tf-green">3 allers-retours inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">150&nbsp;€</span></p></li>
+    <li class="tf-row rv"><div><h4 class="tf-name">Déclinaisons musicales</h4><p class="tf-desc">Tracklists, annonces de sortie, teasers et visuels promotionnels.</p><p class="tf-rev tf-green">1 aller-retour inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">35&nbsp;€</span></p></li>
+    </ul>
+   </div>
+   <div class="tf-panel" role="tabpanel" id="tf-p1" aria-labelledby="tf-t1" hidden>
+    <h3 class="tf-h3">Affiches &amp; communication visuelle</h3><p class="tf-cat tf-green">Concerts, événements, compétitions sportives, campagnes publicitaires, promotions et communication de marque.</p>
+    <ul class="tf-list">
+    <li class="tf-row rv"><div><h4 class="tf-name">Affiche événementielle</h4><p class="tf-desc">Affiche pour un concert ou un événement.</p><p class="tf-rev tf-green">2 allers-retours inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">80&nbsp;€</span></p></li>
+    <li class="tf-row rv"><div><h4 class="tf-name">Visuel publicitaire</h4><p class="tf-desc">Campagnes publicitaires, promotions et communication de marque.</p><p class="tf-rev tf-green">2 allers-retours inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">90&nbsp;€</span></p></li>
+    <li class="tf-row rv"><div><h4 class="tf-name">Visuel sportif</h4><p class="tf-desc">Visuel pour une compétition ou un événement sportif.</p><p class="tf-rev tf-green">2 allers-retours inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">50&nbsp;€</span></p></li>
+    </ul>
+   </div>
+   <div class="tf-panel" role="tabpanel" id="tf-p2" aria-labelledby="tf-t2" hidden>
+    <h3 class="tf-h3">Réseaux sociaux &amp; contenus digitaux</h3><p class="tf-cat tf-green">Publications Instagram, stories, carrousels, campagnes digitales et contenus destinés aux réseaux sociaux.</p>
+    <ul class="tf-list">
+    <li class="tf-row rv"><div><h4 class="tf-name">Publication réseaux sociaux</h4><p class="tf-desc">Publication ou story pour vos réseaux.</p><p class="tf-rev tf-green">1 aller-retour inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">35&nbsp;€</span></p></li>
+    <li class="tf-row rv"><div><h4 class="tf-name">Carrousel (jusqu’à 5 slides)</h4><p class="tf-desc">Série de slides pour vos publications Instagram.</p><p class="tf-rev tf-green">2 allers-retours inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">70&nbsp;€</span></p></li>
+    <li class="tf-row rv"><div><h4 class="tf-name">Pack de contenus</h4><p class="tf-desc">Contenus destinés aux réseaux sociaux et aux campagnes digitales.</p><p class="tf-rev tf-green">2 allers-retours inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">150&nbsp;€</span></p></li>
+    </ul>
+   </div>
+   <div class="tf-panel" role="tabpanel" id="tf-p3" aria-labelledby="tf-t3" hidden>
+    <h3 class="tf-h3">Identité visuelle &amp; branding</h3><p class="tf-cat tf-green">Création de logo, recherche graphique, palette chromatique, typographies, univers de marque et déclinaisons.</p>
+    <ul class="tf-list">
+    <li class="tf-row rv"><div><h4 class="tf-name">Création de logo</h4><p class="tf-desc">Création du logo de votre marque.</p><p class="tf-rev tf-green">2 allers-retours inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">150&nbsp;€</span></p></li>
+    <li class="tf-row rv"><div><h4 class="tf-name">Identité visuelle</h4><p class="tf-desc">Recherche graphique, palette chromatique et typographies.</p><p class="tf-rev tf-green">3 allers-retours inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">350&nbsp;€</span></p></li>
+    <li class="tf-row rv"><div><h4 class="tf-name">Identité de marque complète</h4><p class="tf-desc">Univers de marque et déclinaisons.</p><p class="tf-rev tf-green">3 allers-retours inclus</p></div><p class="tf-cost"><span class="tf-from">À partir de</span><span class="tf-price">600&nbsp;€</span></p></li>
+    </ul>
+   </div>
+  </div>
+  <div class="tf-packs">
+   <p class="tf-eyebrow tf-green rv">MES PACKS</p>
+   <h3 class="tf-h3 tf-h3--xl rv">Des formules pensées pour vos projets.</h3>
+   <div class="tf-pack-grid">
+   <article class="tf-pack glass rv"><p class="tf-pname tf-green">Pack Artiste</p><p class="tf-pprice">199&nbsp;€</p>
+    <ul class="tf-incl"><li>1 pochette de single</li><li>1 visuel d’annonce de sortie</li><li>1 déclinaison story Instagram</li></ul>
+    <div class="tf-rev-box"><p class="tf-rev-title">2 allers-retours de modifications inclus</p><ul><li>2 allers-retours sur la création principale</li><li>1 ajustement sur les déclinaisons (visuel d’annonce et story)</li></ul></div>
+    <a class="btn tf-choose" href="#projet?pack=artiste">Choisir cette formule</a></article>
+   <article class="tf-pack glass rv"><p class="tf-pname tf-green">Pack Communication</p><p class="tf-pprice">249&nbsp;€</p>
+    <ul class="tf-incl"><li>1 affiche publicitaire</li><li>3 publications réseaux sociaux</li><li>2 déclinaisons story</li></ul>
+    <div class="tf-rev-box"><p class="tf-rev-title">2 allers-retours de modifications inclus</p><ul><li>2 allers-retours sur la direction graphique</li><li>1 ajustement sur les déclinaisons (publications et stories)</li></ul></div>
+    <a class="btn tf-choose" href="#projet?pack=communication">Choisir cette formule</a></article>
+   <article class="tf-pack glass rv"><p class="tf-pname tf-green">Pack Identité</p><p class="tf-pprice">499&nbsp;€</p>
+    <ul class="tf-incl"><li>1 logo principal</li><li>1 déclinaison du logo</li><li>Palette de couleurs</li><li>Sélection typographique</li><li>3 modèles de publications</li></ul>
+    <div class="tf-rev-box"><p class="tf-rev-title">3 allers-retours de modifications inclus</p><ul><li>3 allers-retours sur le logo et l’identité visuelle</li><li>1 ajustement sur les modèles de publications</li></ul></div>
+    <a class="btn tf-choose" href="#projet?pack=identite">Choisir cette formule</a></article>
+   </div>
+  </div>
+  <div class="tf-rev-note">
+   <p class="tf-eyebrow tf-green rv">MODIFICATIONS</p>
+   <div class="tf-rev-cols">
+    <p class="tf-lead rv">Chaque prestation inclut un nombre défini d’allers-retours de modifications. Toute demande supplémentaire ou tout changement important du brief initial pourra faire l’objet d’un devis complémentaire. Les corrections liées à une erreur de ma part restent bien entendu gratuites.</p>
+    <ul class="tf-rev-list">
+     <li class="rv">Un aller-retour correspond à une série de remarques regroupées de votre part, suivie d’une nouvelle proposition de ma part.</li>
+     <li class="rv">Les petites corrections regroupées dans un même retour comptent comme un seul aller-retour.</li>
+     <li class="rv">Une nouvelle direction artistique, une refonte complète ou une demande supplémentaire non prévue dans le brief initial peut nécessiter un devis complémentaire.</li>
+     <li class="rv">Une erreur de ma part (faute de frappe, mauvais format livré ou élément oublié dans le brief validé) est corrigée gratuitement et ne consomme pas de modification incluse.</li>
+    </ul>
+   </div>
+  </div>
+  <div class="tf-opt">
+   <h3 class="tf-h3 rv">Options supplémentaires</h3>
+   <dl class="tf-optlist"><div class="rv"><dt>Déclinaison d’un visuel</dt><dd>20 à 40&nbsp;€</dd></div><div class="rv"><dt>Format supplémentaire</dt><dd>15 à 25&nbsp;€</dd></div><div class="rv"><dt>Modification supplémentaire importante</dt><dd>20 à 40&nbsp;€</dd></div><div class="rv"><dt>Livraison express</dt><dd>Supplément de 25 à 40&nbsp;%</dd></div><div class="rv"><dt>Fichier source modifiable</dt><dd>30 à 60&nbsp;€</dd></div></dl>
+   <p class="tf-note tf-green rv">Les options dépendent de la prestation et sont confirmées dans le devis.</p>
+  </div>
+  <div class="tf-cta">
+   <h3 class="tf-h3 tf-h3--xl rv">Un projet particulier en tête ?</h3>
+   <p class="tf-lead rv">Ces tarifs sont des repères. Parlons de votre projet et construisons ensemble une proposition adaptée à vos besoins.</p>
+   <p class="rv"><a class="btn" href="#projet">Demander un devis</a></p>
+   <p class="tf-note tf-green rv">Aucun projet ne se ressemble. Les tarifs définitifs sont confirmés après étude de votre demande.</p>
+  </div>
+  <div class="tf-droits" id="droits">
+   <p class="tf-eyebrow tf-green rv">PROPRIÉTÉ INTELLECTUELLE</p>
+   <h3 class="tf-h3 tf-h3--xl rv">Vos créations, vos droits.</h3>
+   <p class="tf-lead rv">Chaque création possède son propre cadre d’utilisation. J’accorde une attention particulière aux droits d’auteur afin de garantir une utilisation claire et transparente de chaque projet.</p>
+   <div class="tf-dr-grid">
+    <article class="tf-dr-card glass rv"><p class="tf-dr-label tf-green">LICENCE D’UTILISATION</p>
+     <h4>Une utilisation définie pour chaque projet</h4>
+     <p>Les prestations comprennent les autorisations d’utilisation prévues pour le projet concerné. Elles permettent notamment d’exploiter les créations sur les supports et dans les conditions définis au devis.</p>
+     <ul class="tf-dr-list"><li><strong>Affiches</strong> : communication de l’événement concerné.</li><li><strong>Pochettes musicales</strong> : sortie et promotion du projet musical.</li><li><strong>Réseaux sociaux</strong> : publication sur les plateformes convenues.</li><li><strong>Visuels publicitaires</strong> : exploitation dans le cadre de la campagne définie.</li></ul></article>
+    <article class="tf-dr-card glass rv"><p class="tf-dr-label tf-green">CESSION DES DROITS PATRIMONIAUX</p>
+     <h4>Une exploitation plus étendue</h4>
+     <p>Pour certains projets, notamment la création de logos et d’identités visuelles, une cession des droits patrimoniaux peut être prévue par contrat. Elle permet au client de bénéficier de droits d’exploitation plus larges, selon les conditions définies ensemble.</p>
+     <ul class="tf-dr-list"><li>La cession est formalisée par écrit.</li><li>Les droits transmis sont détaillés dans le contrat.</li><li>Les supports, les usages, le territoire et la durée sont précisés.</li><li>Les modalités financières sont définies selon le projet.</li><li>Le droit moral de l’auteur reste protégé et ne peut pas être cédé.</li></ul></article>
+   </div>
+   <div class="tf-dr-table">
+    <h4 class="tf-h3 rv">Les droits selon les prestations</h4>
+    <dl class="tf-dr-rows"><div class="tf-dr-row rv"><dt>Pochettes musicales</dt><dd>Utilisation pour la sortie et la promotion du projet musical.</dd></div><div class="tf-dr-row rv"><dt>Affiches événementielles</dt><dd>Utilisation pour la communication de l’événement concerné.</dd></div><div class="tf-dr-row rv"><dt>Visuels publicitaires</dt><dd>Utilisation dans le cadre de la campagne définie.</dd></div><div class="tf-dr-row rv"><dt>Réseaux sociaux</dt><dd>Publication sur les supports convenus.</dd></div><div class="tf-dr-row rv"><dt>Logos</dt><dd>Possibilité de prévoir une cession étendue des droits patrimoniaux pour permettre l’exploitation professionnelle du logo.</dd></div><div class="tf-dr-row rv"><dt>Identités visuelles</dt><dd>Cession des droits patrimoniaux sur les éléments originaux concernés, selon les modalités du contrat.</dd></div></dl>
+    <p class="tf-note tf-green rv">Les droits exacts sont toujours détaillés dans le devis ou le contrat associé à la commande.</p>
+   </div>
+   <div class="tf-dr-evo rv">
+    <div><h4>Votre projet évolue ?</h4><p>Une nouvelle campagne, un changement de support ou une exploitation commerciale supplémentaire ? Les conditions d’utilisation peuvent être adaptées à vos nouveaux besoins. Contactez-moi pour étudier votre demande et obtenir une proposition personnalisée.</p></div>
+    <a class="btn ghost" href="#projet">Demander un devis</a>
+   </div>
+   <p class="tf-dr-legal tf-green rv">Les modalités précises de propriété intellectuelle et d’exploitation sont définies dans les devis et contrats associés à chaque projet. Les créations originales sont protégées conformément au Code de la propriété intellectuelle.</p>
+  </div>
+  
+ </div></section>
 </section>
 
 <section id="projet" class="wrap page" hidden>
@@ -166,7 +354,8 @@ footer .logo img{display:block;width:min(260px,70vw);height:auto}
    <label>Adresse e-mail<input type="email" name="email" autocomplete="email" required></label>
    <label>Réseau social ou autre contact (facultatif)<input name="Contact"></label></fieldset>
   <fieldset hidden><legend tabindex="-1">Informations complémentaires</legend>
-   <label>Budget estimé (facultatif)<select name="Budget"><option value="">Non précisé</option><option>Moins de 100 €</option><option>100 à 250 €</option><option>250 à 500 €</option><option>500 à 1 000 €</option><option>Plus de 1 000 €</option></select></label>
+   <label>Prestation ou formule souhaitée (facultatif)<select name="Prestation souhaitée"><option value="">À définir ensemble</option><optgroup label="Mes packs"><option>Pack Artiste — 199 €</option><option>Pack Communication — 249 €</option><option>Pack Identité — 499 €</option></optgroup><optgroup label="Musique &amp; univers artistiques"><option>Pochette de single — à partir de 90 €</option><option>Pochette d’EP / album — à partir de 150 €</option><option>Déclinaisons musicales — à partir de 35 €</option></optgroup><optgroup label="Affiches &amp; communication visuelle"><option>Affiche événementielle — à partir de 80 €</option><option>Visuel publicitaire — à partir de 90 €</option><option>Visuel sportif — à partir de 50 €</option></optgroup><optgroup label="Réseaux sociaux &amp; contenus digitaux"><option>Publication réseaux sociaux — à partir de 35 €</option><option>Carrousel (jusqu’à 5 slides) — à partir de 70 €</option><option>Pack de contenus — à partir de 150 €</option></optgroup><optgroup label="Identité visuelle &amp; branding"><option>Création de logo — à partir de 150 €</option><option>Identité visuelle — à partir de 350 €</option><option>Identité de marque complète — à partir de 600 €</option></optgroup><option>Autre demande / projet sur mesure</option></select></label>
+   <p class="hint note-tarifs">Précision : les tarifs sont indicatifs et peuvent être modulés et ajustés en fonction de votre demande.</p>
    <label>Échéance souhaitée<input name="Délai" placeholder="Ex. : 15 janvier, ou sous trois semaines" required></label>
    <label>Références visuelles (facultatif : 5 images, 10 Mo au total)<input type="file" name="attachment" id="files" accept="image/*" multiple></label></fieldset>
   <fieldset hidden><legend tabindex="-1">Récapitulatif</legend><dl id="recap"></dl><p class="hint">Vos informations servent à traiter votre demande de devis. Elles sont transmises par e-mail via le service FormSubmit.</p></fieldset>
@@ -185,7 +374,7 @@ footer .logo img{display:block;width:min(260px,70vw);height:auto}
 
 <div id="dock" role="group" aria-label="Composer mon projet"><span class="line">Je conçois <span class="pick" data-k="p"><button type="button" class="trigger" aria-expanded="false">vos idées</button></span>,</span> <span class="line">dans l’univers <span class="pick" data-k="s"><button type="button" class="trigger" aria-expanded="false">qui vous ressemble</button></span></span><span class="slot"></span></div>
 <footer><div class="wrap"><a class="logo" href="#accueil" aria-label="Maison MP, accueil"><img class="flogo" alt="" width="1400" height="488"></a><p>Du design graphique pensé dans le thème de votre choix.</p>
-<nav aria-label="Pied de page"><a href="#accueil">Accueil</a><a href="https://mathieu008.github.io/Mon-Portfolio-2026/#design">Portfolio</a><a href="#contact">Parlons de votre projet</a><span class="social" style="display:contents"></span></nav><p>© 2026 Maison MP. All rights reserved.</p></div></footer>
+<nav aria-label="Pied de page"><a href="#accueil">Accueil</a><a href="https://mathieu008.github.io/Mon-Portfolio-2026/#design">Portfolio</a><a href="#tarifs">Tarifs</a><a href="#droits">Droits d’auteur</a><a href="#contact">Parlons de votre projet</a><span class="social" style="display:contents"></span></nav><p>© 2026 Maison MP. All rights reserved.</p></div></footer>
 
 <script>
 // ===== À CONFIGURER =====
@@ -230,14 +419,15 @@ addEventListener("keydown",e=>{if(e.key=="Escape"){closeMenus();menu(false)}});
 if(location.hash=="#portfolio")location.replace("https://mathieu008.github.io/Mon-Portfolio-2026/#design");
 function route(){const [r,q]=location.hash.slice(1).split("?"),id=["projet","contact"].includes(r)?r:"accueil";
  $$("main>section").forEach(s=>s.hidden=s.id!=id);$$("header nav a").forEach(a=>a.hash=="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
- if(q){const u=new URLSearchParams(q);if(P.includes(u.get("p")))$("#fp").value=u.get("p");if(S.includes(u.get("s")))$("#fs").value=u.get("s");show(0)}
- closeMenus();menu(false);scrollTo({top:0,behavior:"instant"})}
+ if(q){const u=new URLSearchParams(q);if(P.includes(u.get("p")))$("#fp").value=u.get("p");if(S.includes(u.get("s")))$("#fs").value=u.get("s");
+  const pk=PACKS[u.get("pack")];if(pk){$("#fp").value=pk.p;$('[name="Prestation souhaitée"]').value=pk.s;const t=$("[name=Description]");t.value="Formule choisie : "+pk.n+" ("+pk.prix+")\n"+pk.d.map(x=>"– "+x).join("\n")+"\n\n"+t.value.replace(/^Formule choisie :[\s\S]*?\n\n/,"")}show(0)}
+ closeMenus();menu(false);["tarifs","droits"].includes(r)?$("#"+r).scrollIntoView():scrollTo({top:0,behavior:"instant"})}
 
 // Formulaire
 let step=0;const sets=$$("fieldset");
 $("#files").parentElement.hidden=!CONFIG.fichiers;$("#files").disabled=!CONFIG.fichiers;
 function show(n){step=n;sets.forEach((f,i)=>f.hidden=i!=n);$$(".steps li").forEach((l,i)=>{l.classList.toggle("on",i<=n);i==n?l.setAttribute("aria-current","step"):l.removeAttribute("aria-current")});$("#prev").style.visibility=n?"visible":"hidden";$("#next").textContent=n==3?"Envoyer ma demande":"Continuer";msg.textContent="";
- if(n==3){const d=$("#recap");d.replaceChildren();$$("input,select,textarea",form).forEach(i=>{if(i.name.startsWith("_")||i.disabled)return;const v=i.type=="file"?[...i.files].map(f=>f.name).join(", "):i.value;if(!v)return;const r=el("div");r.append(el("dt",{textContent:{email:"E-mail",attachment:"Références",Prestation:"Nature du projet",Style:"Direction artistique souhaitée",Description:"Parlez-moi de votre idée",Budget:"Budget estimé","Délai":"Échéance souhaitée"}[i.name]||i.name}),el("dd",{textContent:v}));d.append(r)})}}
+ if(n==3){const d=$("#recap");d.replaceChildren();$$("input,select,textarea",form).forEach(i=>{if(i.name.startsWith("_")||i.disabled)return;const v=i.type=="file"?[...i.files].map(f=>f.name).join(", "):i.value;if(!v)return;const r=el("div");r.append(el("dt",{textContent:{email:"E-mail",attachment:"Références",Prestation:"Nature du projet",Style:"Direction artistique souhaitée",Description:"Parlez-moi de votre idée","Délai":"Échéance souhaitée"}[i.name]||i.name}),el("dd",{textContent:v}));d.append(r)})}}
 function valid(){for(const i of $$("input,select,textarea",sets[step])){if(i.required)i.setCustomValidity(i.value.trim()?"":"Ce champ est nécessaire.");
  if(i.type=="file"){const f=[...i.files];i.setCustomValidity(f.length>5||f.reduce((a,x)=>a+x.size,0)>1e7?"5 images et 10 Mo au maximum.":"")}
  i.setAttribute("aria-invalid",!i.checkValidity());if(!i.checkValidity()){i.reportValidity();return false}}return true}
@@ -254,6 +444,11 @@ form.onsubmit=async e=>{e.preventDefault();if(!valid())return;
  catch(err){msg.textContent="L’envoi n’a pas abouti. Vos réponses sont conservées sur cette page : réessayez ou contactez le studio. (Détail : "+err.message+")"}
  b.disabled=p.disabled=false};
 
+const PACKS={artiste:{n:"Pack Artiste",prix:"199 €",p:"Un visuel musical (cover d’album, etc.)",s:"Pack Artiste — 199 €",d:["1 pochette de single","1 visuel d’annonce de sortie","1 déclinaison story Instagram"]},communication:{n:"Pack Communication",prix:"249 €",p:"Une affiche publicitaire",s:"Pack Communication — 249 €",d:["1 affiche publicitaire","3 publications réseaux sociaux","2 déclinaisons story"]},identite:{n:"Pack Identité",prix:"499 €",p:"Une identité visuelle et rebranding",s:"Pack Identité — 499 €",d:["1 logo principal","1 déclinaison du logo","Palette de couleurs","Sélection typographique","3 modèles de publications"]}};
+// Tarifs : catégories
+const tfT=$$(".tf-tab"),tfP=$$(".tf-panel");
+function tfSelect(i,focus){tfT.forEach((t,j)=>{t.setAttribute("aria-selected",j==i);t.tabIndex=j==i?0:-1});tfP.forEach((p,j)=>p.hidden=j!=i);if(focus)tfT[i].focus()}
+tfT.forEach((t,i)=>{t.onclick=()=>tfSelect(i);t.onkeydown=e=>{const n={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:tfT.length-1}[e.key];if(n!==undefined){e.preventDefault();tfSelect((n+tfT.length)%tfT.length,true)}}});
 $(".flogo").src=$("img.mark").src;
 document.documentElement.classList.add("js");
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target)}}));
