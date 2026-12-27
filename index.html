@@ -195,6 +195,9 @@ footer .logo img{display:block;width:min(260px,70vw);height:auto}
 .tf-rev-note{margin-top:clamp(3.5rem,7vw,5.5rem)}.tf-rev-note .tf-lead{max-width:36rem}
 .tf-rev-list{list-style:none;margin-top:1.8rem;border-top:1px solid var(--line)}.tf-rev-list li{padding:.95rem 0;border-bottom:1px solid var(--line);font-size:1rem;line-height:1.55;opacity:.88}
 @media(min-width:900px){.tf-rev-cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(3rem,6vw,7rem);align-items:start}.tf-rev-note .tf-lead{max-width:none}.tf-rev-list{margin-top:0}}
+.cgv-art{max-width:60rem;margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--line)}
+.cgv-art h3{font-family:var(--nom);font-weight:700;font-size:clamp(1.4rem,2.6vw,1.9rem);letter-spacing:-.035em;line-height:1.2;margin-bottom:1.4rem;text-wrap:balance}
+.cgv-art p{font-size:1.05rem;line-height:1.75;opacity:.92}.cgv-art p+p{margin-top:1.1rem}
 </style>
 </head>
 <body>
@@ -357,13 +360,25 @@ footer .logo img{display:block;width:min(260px,70vw);height:auto}
    <label>Prestation ou formule souhaitée (facultatif)<select name="Prestation souhaitée"><option value="">À définir ensemble</option><optgroup label="Mes packs"><option>Pack Artiste — 199 €</option><option>Pack Communication — 249 €</option><option>Pack Identité — 499 €</option></optgroup><optgroup label="Musique &amp; univers artistiques"><option>Pochette de single — à partir de 90 €</option><option>Pochette d’EP / album — à partir de 150 €</option><option>Déclinaisons musicales — à partir de 35 €</option></optgroup><optgroup label="Affiches &amp; communication visuelle"><option>Affiche événementielle — à partir de 80 €</option><option>Visuel publicitaire — à partir de 90 €</option><option>Visuel sportif — à partir de 50 €</option></optgroup><optgroup label="Réseaux sociaux &amp; contenus digitaux"><option>Publication réseaux sociaux — à partir de 35 €</option><option>Carrousel (jusqu’à 5 slides) — à partir de 70 €</option><option>Pack de contenus — à partir de 150 €</option></optgroup><optgroup label="Identité visuelle &amp; branding"><option>Création de logo — à partir de 150 €</option><option>Identité visuelle — à partir de 350 €</option><option>Identité de marque complète — à partir de 600 €</option></optgroup><option>Autre demande / projet sur mesure</option></select></label>
    <p class="hint note-tarifs">Précision : les tarifs sont indicatifs et peuvent être modulés et ajustés en fonction de votre demande.</p>
    <label>Échéance souhaitée<input name="Délai" placeholder="Ex. : 15 janvier, ou sous trois semaines" required></label>
-   <label>Références visuelles (facultatif : 5 images, 10 Mo au total)<input type="file" name="attachment" id="files" accept="image/*" multiple></label></fieldset>
+   <label>Références visuelles (facultatif : 5 images, 10 Mo au total)<input type="file" name="attachment" id="files" accept="image/*" multiple aria-describedby="files-note"></label>
+   <p class="hint note-tarifs" id="files-note">En transmettant des images, photographies ou éléments graphiques à Maison MP, le client confirme disposer des droits et autorisations nécessaires à leur utilisation dans le cadre de la prestation demandée.</p></fieldset>
   <fieldset hidden><legend tabindex="-1">Récapitulatif</legend><dl id="recap"></dl><p class="hint">Vos informations servent à traiter votre demande de devis. Elles sont transmises par e-mail via le service FormSubmit.</p></fieldset>
   <input name="_honey" tabindex="-1" autocomplete="off" hidden>
   <input type="hidden" name="_subject" value="Nouvelle demande de devis - Maison MP"><input type="hidden" name="_template" value="table">
   <p class="msg" role="status"></p>
   <div class="bar"><button type="button" class="btn ghost" id="prev">Retour</button><button class="btn" id="next">Continuer</button></div>
  </form>
+</section>
+
+<section id="cgv" class="wrap page" hidden>
+ <h2>Conditions générales de vente</h2>
+ <section class="cgv-art" aria-labelledby="cgv-elements">
+  <h3 id="cgv-elements">Images, photographies et éléments fournis par le client</h3>
+  <p>Le client garantit disposer des droits, autorisations et licences nécessaires à l’utilisation des photographies, illustrations, logos et autres éléments transmis à Maison MP dans le cadre de la prestation.</p>
+  <p>Le client autorise Maison MP à utiliser et à modifier ces éléments dans la stricte mesure nécessaire à la réalisation de la prestation commandée.</p>
+  <p>Le client demeure responsable de l’obtention des autorisations nécessaires auprès des photographes, auteurs, titulaires de droits et personnes représentées.</p>
+  <p>Maison MP ne pourra être tenue responsable de l’utilisation non autorisée d’éléments fournis par le client, sous réserve de ses propres obligations légales et de sa responsabilité en cas de faute.</p>
+ </section>
 </section>
 
 <section id="contact" class="wrap page" hidden>
@@ -374,14 +389,14 @@ footer .logo img{display:block;width:min(260px,70vw);height:auto}
 
 <div id="dock" role="group" aria-label="Composer mon projet"><span class="line">Je conçois <span class="pick" data-k="p"><button type="button" class="trigger" aria-expanded="false">vos idées</button></span>,</span> <span class="line">dans l’univers <span class="pick" data-k="s"><button type="button" class="trigger" aria-expanded="false">qui vous ressemble</button></span></span><span class="slot"></span></div>
 <footer><div class="wrap"><a class="logo" href="#accueil" aria-label="Maison MP, accueil"><img class="flogo" alt="" width="1400" height="488"></a><p>Du design graphique pensé dans le thème de votre choix.</p>
-<nav aria-label="Pied de page"><a href="#accueil">Accueil</a><a href="https://mathieu008.github.io/Mon-Portfolio-2026/#design">Portfolio</a><a href="#tarifs">Tarifs</a><a href="#droits">Droits d’auteur</a><a href="#contact">Parlons de votre projet</a><span class="social" style="display:contents"></span></nav><p>© 2026 Maison MP. All rights reserved.</p></div></footer>
+<nav aria-label="Pied de page"><a href="#accueil">Accueil</a><a href="https://mathieu008.github.io/Mon-Portfolio-2026/#design">Portfolio</a><a href="#tarifs">Tarifs</a><a href="#droits">Droits d’auteur</a><a href="#cgv">CGV</a><a href="#contact">Parlons de votre projet</a><span class="social" style="display:contents"></span></nav><p>© 2026 Maison MP. All rights reserved.</p></div></footer>
 
 <script>
 // ===== À CONFIGURER =====
 const CONFIG={
- endpoint:"https://formsubmit.co/ajax/mpasquet08@gmail.com", // envoi par FormSubmit
+ endpoint:"https://formsubmit.co/ajax/maisonmp.studiodesign@gmail.com", // envoi par FormSubmit
  fichiers:true, // pièces jointes (10 Mo au total)
- email:"mpasquet08@gmail.com", // adresse publique du studio
+ email:"maisonmp.studiodesign@gmail.com", // adresse publique du studio
  reseaux:{Instagram:"https://www.instagram.com/bymathieu_psqt/",TikTok:"https://www.tiktok.com/@bymathieu_psqt"}
 };
 const P=["Un visuel sportif","Un visuel pour les réseaux sociaux","Une affiche publicitaire","Un visuel musical (cover d’album, etc.)","Une identité visuelle et rebranding","Un logo","Des cartes de visite"];
@@ -417,7 +432,7 @@ addEventListener("keydown",e=>{if(e.key=="Escape"){closeMenus();menu(false)}});
 
 // Navigation
 if(location.hash=="#portfolio")location.replace("https://mathieu008.github.io/Mon-Portfolio-2026/#design");
-function route(){const [r,q]=location.hash.slice(1).split("?"),id=["projet","contact"].includes(r)?r:"accueil";
+function route(){const [r,q]=location.hash.slice(1).split("?"),id=["projet","contact","cgv"].includes(r)?r:"accueil";
  $$("main>section").forEach(s=>s.hidden=s.id!=id);$$("header nav a").forEach(a=>a.hash=="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  if(q){const u=new URLSearchParams(q);if(P.includes(u.get("p")))$("#fp").value=u.get("p");if(S.includes(u.get("s")))$("#fs").value=u.get("s");
   const pk=PACKS[u.get("pack")];if(pk){$("#fp").value=pk.p;$('[name="Prestation souhaitée"]').value=pk.s;const t=$("[name=Description]");t.value="Formule choisie : "+pk.n+" ("+pk.prix+")\n"+pk.d.map(x=>"– "+x).join("\n")+"\n\n"+t.value.replace(/^Formule choisie :[\s\S]*?\n\n/,"")}show(0)}
